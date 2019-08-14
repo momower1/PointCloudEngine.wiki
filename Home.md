@@ -1,7 +1,7 @@
 ## Overview
 - Two seperate point cloud renderers with support for splatting and phong lighing
-- Ground Truth Renderer directly renders a subset of the point cloud without preprocessing
-- Octree Renderer builds an octree in a preprocessing step and renders the point cloud with LOD control
+- [Ground Truth Renderer](https://github.com/momower1/PointCloudEngine/wiki/Ground-Truth-Renderer) directly renders a subset of the point cloud without preprocessing
+- [Octree Renderer](https://github.com/momower1/PointCloudEngine/wiki/Octree-Renderer) builds an octree in a preprocessing step and renders the point cloud with LOD control
 - PlyToPointcloud tool for converting .ply files with _x,y,z,nx,ny,nz,red,green,blue_ format into the required .pointcloud format
 
 ## Getting Started
