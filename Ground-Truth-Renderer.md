@@ -14,7 +14,7 @@
   - theta and phi min/max values define the subset of the sphere to be sweeped
 - Restart the engine with the ground truth renderer
 - Select the density of the sparse point cloud
-- [Configure the rendering parameters](https://github.com/momower1/PointCloudEngine/wiki#configuring-the-rendering-parameters) for the splat and sparse splat view modes
+- [Configure the rendering parameters](https://github.com/momower1/PointCloudEngine#configuring-the-rendering-parameters) for the splat and sparse splat view modes
 - Move the camera to the desired distance from the center of the point cloud
 - Press [F8] to start the generation process
 - The file will be stored in the HDF5 directory
