@@ -10,7 +10,7 @@
 
 ## HDF5 Dataset Generation
 - Edit the rendering and HDF5 parameters in the settings file
-  - stepSize influences the amount of viewing angles
+  - stepSize influences the amount of viewing angles (0.2 results in ~1000 angles)
   - theta and phi min/max values define the subset of the sphere to be sweeped
 - Restart the engine with the ground truth renderer
 - Select the density of the sparse point cloud
