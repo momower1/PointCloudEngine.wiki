@@ -19,9 +19,9 @@
     - Sweeps the camera along a sphere around the point cloud
     - sphereStepSize influences the amount of viewing angles (0.2 results in ~1000 angles)
     - theta and phi min/max values define the subset of the sphere to be sweeped
+    - Move the camera to the desired distance from the center of the point cloud
 - Restart the engine with the ground truth renderer
 - Select the density of the sparse point cloud
 - [Configure the rendering parameters](https://github.com/momower1/PointCloudEngine#configuring-the-rendering-parameters) for the splat and sparse splat view modes
-- Move the camera to the desired distance from the center of the point cloud
 - Start the generation process with [F7]/[F8]
 - The file will be stored in the HDF5 directory
