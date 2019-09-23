@@ -13,7 +13,7 @@
   - Waypoint dataset [F7]:
     - Interpolates the camera between the user set waypoints
     - Press [INSERT]/[DELETE] to add/remove a waypoint for the current camera perspective
-    - [SPACE] shows a preview of the interpolation
+    - Holding [SPACE] shows a preview of the interpolation
     - waypointStepSize defines the interpolation value between two waypoints
   - Sphere dataset [F8]:
     - Sweeps the camera along a sphere around the point cloud
