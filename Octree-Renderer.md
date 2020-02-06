@@ -12,5 +12,5 @@
 - Phong Lighting
 
 ## Remarks
-- Octree files larger than ~4GB are not supported by the engine, lower the maxOctreeDepth parameter in the settings file to generate a smaller file
-- When changing the maxOctreeDepth parameter in the settings.txt file you have to delete the old .octree files in the Octrees folder in order to generate a new octree. Otherwise the engine will just load the old file with the old octree depth.
+- Octree files larger than ~4GB are not supported by the engine, lower the maxOctreeDepth parameter in the _Settings.txt_ file to generate a smaller file
+- When changing the maxOctreeDepth parameter in the _Settings.txt_ file you have to delete the old .octree files in the Octrees folder in order to generate a new octree. Otherwise the engine will just load the old file with the old octree depth.
