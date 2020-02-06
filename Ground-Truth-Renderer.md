@@ -10,8 +10,8 @@
 - Phong Lighting
 
 ## Neural Network View Mode:
-- The neural network will be loaded from a _NeuralNetwork.pt_ file
-- A description of the input/output channels of the network must be given in a _NeuralNetworkDescription.txt_ file
+- The neural network must be loaded from a selected .pt file with _Load Model_
+- A description of the input/output channels of the network must be loaded from a .txt file with _Load Description_
 - Each entry consists of:
     - String: Name of the channel (render mode)
     - Int: Dimension of channel
@@ -22,23 +22,23 @@
 ```
 [['PointsSparseColor', 3, 'inp', 'normalize', 0], ['SplatsColor', 3, 'tar', 'normalize', 0]]
 ```
-- Loss between two channels (self and target) that are set in the settings file is computed
-- Screen ratio between these channel renderings can be controlled with UP/DOWN
+- When a _Loss Function_ is selected
+    - Loss between two channels (_Loss Self_ and _Loss Target_) is computed
+    - Screen area between these channel renderings can be controlled _Loss Area_
 
 ## HDF5 Dataset Generation
-- There are two modes for the dataset generation with parameters in the settings file
-  - Waypoint dataset [F7]:
+- There are two modes for the dataset generation with parameters in the _HDF5 Dataset_ tab
+  - Waypoint dataset:
     - Interpolates the camera between the user set waypoints
-    - Press [INSERT]/[DELETE] to add/remove a waypoint for the current camera perspective
-    - Holding [SPACE] shows a preview of the interpolation
-    - waypointStepSize defines the interpolation value between two waypoints
-  - Sphere dataset [F8]:
+    - Use the _Advanced_ tab to add/remove a waypoint for the current camera perspective
+    - _Preview Waypoints_ shows a preview of the interpolation
+    - _Step Size_ controls the interpolation value between two waypoints
+  - Sphere dataset:
     - Sweeps the camera along a sphere around the point cloud
-    - sphereStepSize influences the amount of viewing angles (0.2 results in ~1000 angles)
-    - theta and phi min/max values define the subset of the sphere to be sweeped
-    - Move the camera to the desired distance from the center of the point cloud
-- Restart the engine with the ground truth renderer
-- Select the density of the sparse point cloud
-- [Configure the rendering parameters](https://github.com/momower1/PointCloudEngine#configuring-the-rendering-parameters) for the splat and sparse splat view modes
-- Start the generation process with [F7]/[F8]
-- The file will be stored in the HDF5 directory
+    - _Step Size_ influences the amount of viewing angles (0.2 results in ~1000 angles)
+    - Theta and Phi Min/Max values define the subset of the sphere to be sweeped
+    - Move the camera to the desired distance from the center of the point cloud before generation
+- Start the generation process with _Generate Waypoint HDF5 Dataset_ or _Generate Sphere HDF5 Dataset_
+    - Make sure that the density and rendering parameters for the _Sparse Splats_ view mode are set according to [Configure the rendering parameters](https://github.com/momower1/PointCloudEngine#configuring-the-rendering-parameters) 
+    - The generated file will be stored in the HDF5 directory
+    - After generation all the view points can be selected with the _Camera Recording_ slider
