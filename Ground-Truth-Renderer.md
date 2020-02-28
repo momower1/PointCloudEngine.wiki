@@ -10,6 +10,7 @@
 - Phong Lighting
 
 ## Neural Network View Mode:
+- Neural network should output the splat rendering from a sparse point rendering input
 - The neural network must be loaded from a selected .pt file with _Load Model_
 - A description of the input/output channels of the network must be loaded from a .txt file with _Load Description_
 - Each entry consists of:
@@ -27,6 +28,7 @@
     - Screen area between these channel renderings can be controlled _Loss Area_
 
 ## HDF5 Dataset Generation
+- Rendering resolution must currently be a power of 2
 - There are two modes for the dataset generation with parameters in the _HDF5 Dataset_ tab
   - Waypoint dataset:
     - Interpolates the camera between the user set waypoints
